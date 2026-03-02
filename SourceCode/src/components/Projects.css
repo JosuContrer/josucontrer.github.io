@@ -1,0 +1,124 @@
+/* Featured grid — larger cards */
+.projects-featured {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+  margin-bottom: 64px;
+}
+
+/* "Other" section label */
+.projects-other-label {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  color: var(--color-accent);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 32px;
+  font-weight: 500;
+}
+
+/* Other projects grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Card */
+.project-card {
+  background: var(--color-bg-light);
+  border: 1px solid var(--color-bg-lighter);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: var(--transition);
+}
+
+.project-card:hover {
+  border-color: rgba(100, 255, 218, 0.35);
+  transform: translateY(-6px);
+}
+
+.project-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.project-folder {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.project-icons {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.project-icons a {
+  color: var(--color-text-secondary);
+  display: flex;
+  align-items: center;
+  transition: var(--transition);
+}
+
+.project-icons a:hover {
+  color: var(--color-accent);
+}
+
+.project-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 12px;
+  transition: var(--transition);
+}
+
+.project-card:hover .project-title {
+  color: var(--color-accent);
+}
+
+.project-description {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--color-text-secondary);
+  flex-grow: 1;
+  margin-bottom: 24px;
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin-top: auto;
+}
+
+.project-tech li {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--color-text-secondary);
+  background: var(--color-bg-lighter);
+  padding: 4px 10px;
+  border-radius: 3px;
+  white-space: nowrap;
+}
+
+/* Show more button */
+.projects-toggle {
+  display: flex;
+  justify-content: center;
+  margin-top: 48px;
+}
+
+@media (max-width: 480px) {
+  .projects-featured,
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
